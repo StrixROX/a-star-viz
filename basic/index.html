@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A* Algorithm</title>
+  <script src="algorithms.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body style="display: grid; justify-content: center; align-items: center; box-sizing: border-box; margin: 0;">
+  <h1>Path Finding Algorithms - Visualizer</h1>
+  <div style="display: flex; justify-content: space-between; align-items: center;">
+    <div>
+      <button onclick="setStart()">Set START</button>
+      <button onclick="setGoal()">Set GOAL</button>
+      /
+      <select name="algorithm" id="algorithm">
+        <option value="bfs">BFS</option>
+        <!-- <option value="a_star">A*</option> -->
+      </select>
+      <button onclick="run()">RUN</button>
+    </div>
+  </div>
+  <canvas id="target" width="800" height="800" style="border: 1px solid black; padding: 10px; margin: 5px 0;"></canvas>
+</body>
+</html>
